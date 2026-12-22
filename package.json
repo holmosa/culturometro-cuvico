@@ -1,0 +1,15 @@
+{
+  "name": "culturometro-cuvico",
+  "version": "1.0.0",
+  "description": "Culturómetro CUVICO: encuesta por QR y panel del Inspirador",
+  "scripts": {
+    "dev": "node tools/dev.mjs"
+  },
+  "author": "CUVICO SAS",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  },
+  "type": "module",
+  "private": true
+}

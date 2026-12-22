@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel del Inspirador · Culturómetro CUVICO</title>
+<link rel="icon" href="/img/cuvico-isotipo-naranja.png">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/panel.css">
+</head>
+<body>
+<header class="barra">
+  <div class="barra-izq">
+    <img src="/img/cuvico-horizontal-negativo-simbolo-naranja.png" alt="CUVICO" class="barra-logo">
+    <span class="barra-sep"></span>
+    <span class="barra-titulo">Culturómetro <b>· Panel del Inspirador</b></span>
+  </div>
+  <div class="barra-der oculto" id="barra-acciones">
+    <button class="btn-barra" id="btn-clave">Cambiar clave</button>
+    <button class="btn-barra" id="btn-salir">Salir</button>
+  </div>
+</header>
+<main id="vista" class="vista"></main>
+<div id="modal" class="modal oculto" role="dialog" aria-modal="true"><div class="modal-caja" id="modal-caja"></div></div>
+<div id="toast" class="toast oculto"></div>
+<script src="/vendor/qrcode.js"></script>
+<script src="/vendor/xlsx.min.js"></script>
+<script type="module" src="/js/panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08509F">
+<meta name="description" content="Encuesta de cultura organizacional · CUVICO">
+<title>Culturómetro · CUVICO</title>
+<link rel="icon" href="/img/cuvico-isotipo-naranja.png">
+<link rel="preload" href="/fonts/Rubik-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Rubik-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/encuesta.css">
+</head>
+<body class="hero">
+<div class="deco" aria-hidden="true"><span class="d1"></span><span class="d2"></span><span class="d3"></span><span class="d4"></span><span class="d5"></span></div>
+<div class="barra-progreso"><div id="progreso"></div></div>
+<header class="cab">
+  <button id="atras" class="atras oculto" aria-label="Volver a la pregunta anterior">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div id="marca-cliente" class="marca-cliente"></div>
+  <span id="contador" class="contador"></span>
+</header>
+<main id="app" class="app" aria-live="polite">
+  <div class="cargando">Cargando…</div>
+</main>
+<footer class="pie">
+  <span>Una herramienta de</span>
+  <img src="/img/cuvico-horizontal-color.png" alt="CUVICO" class="pie-logo">
+</footer>
+<script type="module" src="/js/encuesta.js"></script>
+</body>
+</html>

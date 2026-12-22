@@ -1,0 +1,32 @@
+/* Marca CUVICO — base compartida (Rubik incluida en /fonts) */
+@font-face{font-family:'Rubik';font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/Rubik-Regular.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/Rubik-Medium.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/Rubik-SemiBold.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:700;font-style:normal;font-display:swap;src:url(/fonts/Rubik-Bold.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:900;font-style:normal;font-display:swap;src:url(/fonts/Rubik-Black.woff2) format('woff2')}
+:root{
+  --azul:#08509F; --naranja:#FE6106; --negro:#262626; --blanco:#fff;
+  --azul-oscuro:#063B73; --azul-claro:#E8F0F9; --naranja-claro:#FFEDE1;
+  --gris-bg:#F4F6F9; --gris-linea:#DCE2EA; --gris-texto:#5B6672;
+  --verde:#1E9E5A; --amarillo:#E8A317; --rojo:#D64545;
+  --font:'Rubik',Calibri,Arial,Helvetica,sans-serif;
+  --radio:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font);color:var(--negro);background:var(--gris-bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3{color:var(--azul);line-height:1.2;margin:0}
+.oculto{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;border:0;border-radius:10px;padding:.8em 1.4em;font-weight:600;background:var(--azul);color:#fff;transition:background .15s,transform .05s}
+.btn:hover{background:var(--azul-oscuro)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.acento{background:var(--naranja)}
+.btn.acento:hover{background:#e55605}
+.btn.sec{background:#fff;color:var(--azul);border:1.5px solid var(--gris-linea)}
+.btn.sec:hover{border-color:var(--azul);background:#fff}
+.btn.peligro{background:#fff;color:var(--rojo);border:1.5px solid #f0caca}
+.btn.peligro:hover{background:#fdf1f1}
+.btn.chico{padding:.5em .9em;font-size:.88rem;border-radius:8px}
