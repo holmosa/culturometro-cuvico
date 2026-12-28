@@ -327,7 +327,7 @@ function vistaResultado(v, R, sub, nombre) {
       comoLeer(`eNPS = % de promotores (9 y 10) − % de detractores (0 a 6). Va de −100 a +100: positivo significa que hay más promotores que detractores.`) +
       cabVista("Distribución de las respuestas", "Cómo se repartieron las notas de 0 a 10 en cada pregunta.") +
       tarjetaGrafico("enps-t", "Recomendación como lugar de trabajo", "", G.graficoENPS(e.trabajo, textoConEmpresa(ENPS[0].texto, o.nombre)), nombre("eNPS lugar de trabajo")) +
-      tarjetaGrafico("enps-s", "Recomendación de productos o soluciones", "", G.graficoDistribucion(e.soluciones, textoConEmpresa(ENPS[1].texto, o.nombre)), nombre("Recomendación de soluciones"));
+      tarjetaGrafico("enps-s", "Recomendación de productos, servicios y soluciones", "", G.graficoDistribucion(e.soluciones, textoConEmpresa(ENPS[1].texto, o.nombre)), nombre("Recomendación de soluciones"));
   }
   if (v === "pilares") {
     const nucleo = R.pilares.filter((p) => !p.opcional);

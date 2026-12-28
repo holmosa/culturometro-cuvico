@@ -127,7 +127,7 @@ export const PATRONES = [
 
 export const ENPS = [
   { key: "trabajo", texto: "¿Qué tan probable es que recomiendes a {E} a un familiar o amigo como lugar de trabajo?" },
-  { key: "soluciones", texto: "¿Qué tan probable es que recomiendes a un familiar o amigo los productos o soluciones de {E}?" },
+  { key: "soluciones", texto: "¿Qué tan probable es que recomiendes a un familiar o amigo los productos, servicios y soluciones de {E}?" },
 ];
 
 export const VALORES_BASE = [

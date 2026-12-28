@@ -41,7 +41,7 @@ export function exportarExcel(cfg, resps, filtroTexto) {
     [],
     ["Índice general (%)", R.indice, etZona(R.zonaIndice)],
     ["eNPS lugar de trabajo", e.trabajo.score],
-    ["eNPS productos o soluciones", e.soluciones.score],
+    ["eNPS productos, servicios y soluciones", e.soluciones.score],
     ["Culturas cuya sombra puede estar operando", R.patrones.filter((p) => p.operando).map((p) => p.nombre).join(", ") || "Ninguno"],
     [],
     ["Fórmulas", "Porcentaje = promedio (1 a 7) ÷ 7 × 100. Sobre 10 = promedio ÷ 7 × 10. Pilar = promedio de sus ítems. Índice = promedio de los pilares (sin Propósito)."],

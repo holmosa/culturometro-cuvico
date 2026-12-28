@@ -101,7 +101,7 @@ export function graficoENPS(e, titulo) {
   return svg(W, H, s);
 }
 
-// 3. Distribución 0 a 10 (para la recomendación de productos o soluciones).
+// 3. Distribución 0 a 10 (para la recomendación de productos, servicios y soluciones).
 export function graficoDistribucion(e, titulo) {
   const W = 1000, H = 330, x0 = 60, x1 = 960, base = 250;
   if (!e || !e.n) return svg(W, 120, txt(W / 2, 60, "Sin respuestas", { anchor: "middle", color: C.gris }));
@@ -603,7 +603,7 @@ export function graficoENPSCompleto(R, cfg) {
     return t;
   };
   const E = cfg.nombre;
-  s += tarjetaE(40, R.enps.soluciones, `"Recomendaría los productos o soluciones de ${E}"`, "eNPS productos o soluciones", C.azul);
+  s += tarjetaE(40, R.enps.soluciones, `"Recomendaría los productos, servicios y soluciones de ${E}"`, "eNPS productos, servicios y soluciones", C.azul);
   s += tarjetaE(810, R.enps.trabajo, `"Recomendaría ${E} como lugar de trabajo"`, "eNPS lugar de trabajo", C.naranja);
 
   // Lectura factual
@@ -612,7 +612,7 @@ export function graficoENPSCompleto(R, cfg) {
   if (a != null && b != null) {
     const d = b - a;
     lect = d === 0 ? `Las dos recomendaciones tienen el mismo puntaje (${signo(a)}).`
-      : `La recomendación ${d > 0 ? "de los productos o soluciones" : "como lugar de trabajo"} supera a la otra por ${Math.abs(d)} puntos (${signo(Math.max(a, b))} frente a ${signo(Math.min(a, b))}). Hay ${R.enps.trabajo.detractores} detractores como lugar de trabajo.`;
+      : `La recomendación ${d > 0 ? "de los productos, servicios y soluciones" : "como lugar de trabajo"} supera a la otra por ${Math.abs(d)} puntos (${signo(Math.max(a, b))} frente a ${signo(Math.min(a, b))}). Hay ${R.enps.trabajo.detractores} detractores como lugar de trabajo.`;
   }
   s += `<rect x="40" y="796" width="1520" height="72" rx="14" fill="#FFF1E8"/><rect x="40" y="796" width="8" height="72" rx="4" fill="${C.naranja}"/>`;
   s += txt(70, 840, "Lectura:", { size: 21, weight: 800, color: C.negro }) + txt(174, 840, lect, { size: 20, color: C.negro });
